@@ -13,6 +13,14 @@ I help businesses build, fix, modernize and maintain their software.
 
 I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products. They ship fast and are secure and scalable, built with modern frameworks and AI tools.
 
+## Can you fix a vibe coded app?
+
+Yes. I take a vibe coded app and make it secure, scalable and production ready.
+
+I start by reviewing the code, security and hosting.
+
+Then I fix bugs, clean up the structure and set it up to handle real users.
+
 ## Pricing
 
 Open to hourly rates, task-based pricing, project-based pricing, and monthly retainers.

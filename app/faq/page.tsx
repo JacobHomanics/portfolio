@@ -60,17 +60,11 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
     ],
   },
   {
-    question: "What languages are you most familiar with?",
-    lines: [
-      {
-        tools: [
-          { name: "TypeScript", icon: "typescript" },
-          { name: "JavaScript", icon: "javascript" },
-          { name: "Node", icon: "node" },
-          { name: "C#", icon: "csharp" },
-          { name: "Solidity", icon: "solidity" },
-        ],
-      },
+    question: "Can you fix a vibe coded app?",
+    answer: "Yes. I take a vibe coded app and make it secure, scalable and production ready.",
+    plain: [
+      "I start by reviewing the code, security and hosting.",
+      "Then I fix bugs, clean up the structure and set it up to handle real users.",
     ],
   },
   {
