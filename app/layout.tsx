@@ -3,15 +3,15 @@ import "./globals.css";
 import TopNav from "./TopNav";
 
 const SITE_URL = "https://jacobhomanics.com";
-// Pattern: what I do | who I serve | city. Keep under 60 characters.
-const TITLE = "Software Engineer Consultant for Businesses | Austin, TX";
-// Keep under 160 characters.
+// Keep under 60 characters. Used for the title tag and the Open Graph and Twitter titles.
+const TITLE = "Software Engineer | Build, Fix, Scale & Maintain Your App";
+// Keep under 160 characters. Used for the meta description and the Open Graph and Twitter descriptions.
 const DESCRIPTION =
-  "Software engineer consultant in Austin, TX. I build MVPs, turn vibe-coded projects into real products, and modernize or maintain existing ones.";
+  "Software engineer consultant who builds MVPs, makes vibe coded apps production ready, modernizes legacy software, and maintains products.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Software Engineer | Build, Fix, Scale & Maintain Your App",
+  title: TITLE,
   description: DESCRIPTION,
   // The favicon (app/icon.svg) and Apple touch icon (app/apple-icon.png) are picked up automatically.
   openGraph: {
