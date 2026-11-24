@@ -16,21 +16,18 @@ type Line = { label?: string; prefix?: string; tools: Tool[]; and?: boolean };
 // 4 to 6 FAQs. Each question is an h2 phrased the way a client would ask it, with the answer
 // directly below: the direct answer first, one idea per line, plain language. Tool names are
 // always written as text; the icons are decorative.
-const faqs: { question: string; answer?: string; lines?: Line[]; after?: string }[] = [
+const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[] }[] = [
   {
-    question: "What kind of software do you build?",
-    lines: [
-      {
-        tools: [
-          { name: "Websites", icon: "web" },
-          { name: "Mobile Applications", icon: "mobile" },
-          { name: "Video Games", icon: "gamepad" },
-          { name: "VR/AR applications", icon: "vr" },
-          { name: "tooling solutions", icon: "tooling" },
-          { name: "smart contracts", icon: "contract" },
-          { name: "blockchain technologies", icon: "blockchain", before: " and " },
-        ],
-      },
+    question: "What can you help me with?",
+    answer: "I help businesses build, fix, modernize and maintain their software.",
+    // One line per service, then what I build and how.
+    plain: [
+      "Build MVPs.",
+      "Fix and make vibe coded apps production ready.",
+      "Modernize legacy software.",
+      "Maintain products.",
+      "I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
+      "They ship fast and are secure and scalable, built with modern frameworks and AI tools.",
     ],
   },
   {
@@ -47,7 +44,6 @@ const faqs: { question: string; answer?: string; lines?: Line[]; after?: string 
         ],
       },
     ],
-    after: "Tell me about your project and we'll choose the one that fits.",
   },
   {
     question: "What AI tools are you most familiar with?",
@@ -126,7 +122,7 @@ function lineText(line: Line) {
 }
 
 function answerText(item: (typeof faqs)[number]) {
-  return [item.answer, ...(item.lines ?? []).map(lineText), item.after].filter(Boolean).join(" ");
+  return [item.answer, ...(item.plain ?? []), ...(item.lines ?? []).map(lineText)].filter(Boolean).join(" ");
 }
 
 // FAQPage structured data. It must match the answers shown on the page.
@@ -172,10 +168,14 @@ export default function FAQ() {
         <section key={item.question} style={{ marginBottom: 20 }}>
           <h2 style={{ margin: "0 0 8px", fontSize: 20 }}>{item.question}</h2>
           {item.answer ? <p style={{ margin: 0, lineHeight: 1.5 }}>{item.answer}</p> : null}
+          {item.plain?.map(line => (
+            <p key={line} style={{ margin: 0, lineHeight: 1.5 }}>
+              {line}
+            </p>
+          ))}
           {item.lines?.map((line, i) => (
             <ToolLine key={i} line={line} />
           ))}
-          {item.after ? <p style={{ margin: 0, lineHeight: 1.5 }}>{item.after}</p> : null}
         </section>
       ))}
     </main>

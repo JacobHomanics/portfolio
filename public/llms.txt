@@ -2,9 +2,16 @@
 
 > Software engineer consultant for businesses, based in Austin, TX. Works hybrid and remote. Builds MVPs, turns vibe-coded projects into real products, modernizes legacy products, and manages and maintains existing products.
 
-## What I build
+## What I can help with
 
-Websites, mobile applications, video games, VR/AR applications, tooling solutions, smart contracts and blockchain technologies, built fast, secure, and scalable using the latest frameworks, technologies, and AI tools.
+I help businesses build, fix, modernize and maintain their software.
+
+- Build MVPs.
+- Fix and make vibe coded apps production ready.
+- Modernize legacy software.
+- Maintain products.
+
+I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products. They ship fast and are secure and scalable, built with modern frameworks and AI tools.
 
 ## Pricing
 
