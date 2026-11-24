@@ -289,6 +289,18 @@ button[role="tab"][aria-selected="true"] {
   padding: 24px 16px;
 }
 
+.home-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.home-question {
+  margin: 0;
+  font-size: 20px;
+}
+
 @media (max-height: 700px) {
   .home {
     gap: 8px;
@@ -306,8 +318,12 @@ button[role="tab"][aria-selected="true"] {
     padding: 10px 16px;
   }
 
-  .home > h2 {
+  .home .home-lines {
     font-size: 13px !important;
+  }
+
+  .home .home-question {
+    font-size: 16px !important;
   }
 
   .home > div:first-child img {

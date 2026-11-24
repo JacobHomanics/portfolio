@@ -40,14 +40,17 @@ export default function Home() {
         Software Engineer Consultant to Build MVPs, Fix and Make Vibe Coded Apps Production Ready, Modernize Legacy
         Software, and Maintain Products
       </h1>
-      <h2 style={{ margin: 0, fontSize: 16, fontWeight: 700, maxWidth: 560 }}>
-        <span style={{ display: "block" }}>
-          I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products.
-        </span>
-        <span style={{ display: "block" }}>
-          They ship fast and are secure and scalable, built with modern frameworks and AI tools.
-        </span>
-      </h2>
+      <div className="home-intro">
+        <h2 className="home-question">What do you build?</h2>
+        <p className="home-lines" style={{ margin: 0, fontSize: 16, fontWeight: 700, maxWidth: 560 }}>
+          <span style={{ display: "block" }}>
+            I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products.
+          </span>
+          <span style={{ display: "block" }}>
+            They ship fast and are secure and scalable, built with modern frameworks and AI tools.
+          </span>
+        </p>
+      </div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
