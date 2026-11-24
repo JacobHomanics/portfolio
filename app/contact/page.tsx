@@ -24,6 +24,7 @@ export default function Contact() {
           <hr />
         </div>
         <h2 id="reach-me">How else can I reach you?</h2>
+        <p className="contact-answer">You can also reach me on LinkedIn, X, Telegram, email or text.</p>
         <div className="contact-links">
           {contactLinks.map(link => {
             const external = link.url.startsWith("https://");

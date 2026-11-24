@@ -134,7 +134,12 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate style={card}>
-      <h2 style={{ margin: 0, fontSize: 18 }}>How can I send you a message?</h2>
+      <div style={{ display: "grid", gap: 4 }}>
+        <h2 style={{ margin: 0, fontSize: 18 }}>How can I send you a message?</h2>
+        <p style={{ margin: 0, fontSize: 14, color: "var(--text-muted)" }}>
+          Fill in the form and I will reply by email or phone.
+        </p>
+      </div>
       <Field label="Name">
         <input name="name" autoComplete="name" placeholder="Your name" disabled={sending} style={input} />
       </Field>

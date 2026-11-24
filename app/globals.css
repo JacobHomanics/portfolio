@@ -106,8 +106,19 @@ button[role="tab"][aria-selected="true"] {
   flex-direction: column;
 }
 
-.contact-direct h2 {
+.contact-direct h2,
+.contact-direct .contact-answer {
   order: 1;
+}
+
+.contact-answer {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.contact-direct h2 {
+  margin-bottom: 2px;
 }
 
 .contact-direct .contact-links {
@@ -196,14 +207,14 @@ button[role="tab"][aria-selected="true"] {
     grid-area: direct;
     display: grid;
     grid-template-columns: auto 1fr;
-    grid-template-rows: auto 1fr;
+    grid-template-rows: auto auto 1fr;
     column-gap: 40px;
     align-self: stretch;
   }
 
   .contact-direct .contact-or {
     grid-column: 1;
-    grid-row: 1 / span 2;
+    grid-row: 1 / span 3;
     flex-direction: column;
     margin: 0;
   }
@@ -214,7 +225,8 @@ button[role="tab"][aria-selected="true"] {
     border-left: 1px solid var(--border);
   }
 
-  .contact-direct h2 {
+  .contact-direct h2,
+  .contact-direct .contact-answer {
     grid-column: 2;
   }
 
@@ -249,8 +261,8 @@ button[role="tab"][aria-selected="true"] {
   }
 }
 
-/* Short phones (about 667px tall and under). */
-@media (max-height: 720px) and (max-width: 899px) {
+/* Phones, up to about 900px tall. */
+@media (max-height: 900px) and (max-width: 899px) {
   .contact {
     padding: 8px 16px;
     gap: 8px;
@@ -280,6 +292,29 @@ button[role="tab"][aria-selected="true"] {
 
   .contact-or {
     margin-bottom: 4px;
+  }
+
+  .contact-title {
+    font-size: 18px;
+  }
+
+  .contact-form textarea {
+    height: 48px !important;
+    min-height: 30px !important;
+  }
+
+  .contact-link {
+    padding: 5px 9px;
+    font-size: 13px;
+  }
+
+  .contact-direct .contact-or {
+    margin-top: 6px;
+  }
+
+  .contact-answer {
+    margin-bottom: 6px;
+    font-size: 13px;
   }
 }
 
