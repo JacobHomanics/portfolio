@@ -74,7 +74,7 @@ const sections: { question: string; lines?: string[]; bullets?: string[] }[] = [
   },
   {
     question: "Where is Jacob based?",
-    lines: ["Jacob is based in Austin, Texas, and is open to full-time or contract work, on-site, hybrid or remote."],
+    lines: ["Jacob is based in Austin, Texas, and is open to contract and consulting work."],
   },
 ];
 
