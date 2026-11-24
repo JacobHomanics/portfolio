@@ -468,6 +468,21 @@ button[role="tab"][aria-selected="true"] {
     display: none;
   }
 
+  /* Five links share the row with the logo. */
+  .topnav {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .topnav-links {
+    gap: 2px;
+  }
+
+  .topnav-link {
+    padding: 6px 7px;
+    font-size: 14px;
+  }
+
   .topnav-links {
     flex: 1;
     justify-content: flex-end;
@@ -694,5 +709,52 @@ textarea::placeholder {
   .service p {
     font-size: 14px;
     line-height: 1.35;
+  }
+}
+
+/* About page: reads top to bottom and can scroll. */
+.about {
+  box-sizing: border-box;
+  flex: 1;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.about h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.about p {
+  margin: 0 0 4px;
+  line-height: 1.5;
+}
+
+.about ul {
+  margin: 4px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+  line-height: 1.5;
+}
+
+.about .button {
+  display: inline-block;
+}
+
+@media (min-width: 900px) {
+  .about h1 {
+    font-size: 40px;
   }
 }
