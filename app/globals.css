@@ -577,3 +577,122 @@ textarea::placeholder {
   border: 1px solid var(--border);
   border-radius: 50%;
 }
+
+/* Services page: everything fits one screen. */
+.services {
+  box-sizing: border-box;
+  flex: 1;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.services-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.service {
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.service h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.service p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.service p:first-of-type {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.services-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.button {
+  padding: 10px 20px;
+  color: #fff;
+  background: var(--link);
+  border: 1px solid var(--link);
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (min-width: 900px) {
+  .services {
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .services-title {
+    font-size: 36px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .service {
+    padding: 16px 20px;
+  }
+
+  .service h2 {
+    font-size: 20px;
+  }
+
+  .service p {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 900px) and (max-height: 700px) {
+  .services {
+    padding: 12px 24px;
+    gap: 12px;
+  }
+
+  .services-title {
+    font-size: 28px;
+  }
+
+  .service {
+    padding: 10px 16px;
+  }
+
+  .service h2 {
+    font-size: 17px;
+  }
+
+  .service p {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+}

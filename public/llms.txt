@@ -36,6 +36,7 @@ Open to hourly rates, task-based pricing, project-based pricing, and monthly ret
 ## Pages
 
 - [Home](https://jacobhomanics.com): who I am, what I do, and featured projects
+- [Services](https://jacobhomanics.com/services): building MVPs, making vibe coded apps production ready, modernizing legacy software, and maintaining products
 - [FAQ](https://jacobhomanics.com/faq): common questions about working with me
 - [Contact](https://jacobhomanics.com/contact): send a message by email or phone
 
