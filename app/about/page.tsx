@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 // Keep the title under 60 characters and the description under 160.
-const TITLE = "Jacob Homanics | Software Engineer & Consultant | Austin";
+const TITLE = "Jacob Homanics | Independent Software Consultant | Austin";
 const DESCRIPTION =
-  "Jacob Homanics is an Austin software engineer and consultant who takes web, mobile, game and Web3 products from prototype to launch for startups and teams.";
+  "Jacob Homanics is an independent software consultant in Austin who takes web, mobile, game and Web3 products from prototype to launch for startups and teams.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Jacob Homanics",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, software engineer consultant" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
 };
@@ -26,7 +26,7 @@ const sections: { question: string; lines?: string[]; bullets?: string[] }[] = [
   {
     question: "Who is Jacob Homanics?",
     lines: [
-      "Jacob Homanics is a full stack engineer and consultant based in Austin, Texas.",
+      "Jacob Homanics is an independent software consultant and full stack engineer based in Austin, Texas.",
       "He takes ideas from prototype to launch.",
       "He has shipped web, mobile, game and Web3 products that generated $240K+ in revenue.",
     ],
@@ -74,14 +74,14 @@ const sections: { question: string; lines?: string[]; bullets?: string[] }[] = [
   },
   {
     question: "Where is Jacob based?",
-    lines: ["Jacob is based in Austin, Texas, and is open to contract and consulting work."],
+    lines: ["Jacob is based in Austin, Texas, and is open to freelance, contract and consulting work."],
   },
 ];
 
 export default function About() {
   return (
     <main id="main" className="about">
-      <h1>Jacob Homanics, Software Engineer &amp; Consultant in Austin, TX</h1>
+      <h1>Jacob Homanics, Independent Software Consultant in Austin, TX</h1>
       {sections.map(section => (
         <section key={section.question}>
           <h2>{section.question}</h2>

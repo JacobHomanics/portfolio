@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 // Keep the title under 60 characters and the description under 160.
-const TITLE = "Software Engineer Services | Build, Fix, Modernize";
+const TITLE = "Freelance Software Services | Build, Fix, Modernize";
 const DESCRIPTION =
-  "Software engineer consultant services: building MVPs, making vibe coded apps production ready, modernizing legacy software, and maintaining products.";
+  "Independent software consultant: I build MVPs, make vibe coded apps production ready, modernize legacy software, and maintain products.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Jacob Homanics",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, software engineer consultant" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
 };
@@ -27,7 +27,7 @@ const services = [
     question: "Can you build my MVP?",
     lines: [
       "Yes. I build MVPs for businesses.",
-      "I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
+      "I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
       "They ship fast and are secure and scalable, built with modern frameworks and AI tools.",
     ],
   },
@@ -52,7 +52,7 @@ const services = [
 export default function Services() {
   return (
     <main id="main" className="services">
-      <h1 className="services-title">Software engineering services to build, fix, modernize and maintain your product</h1>
+      <h1 className="services-title">Freelance software services to build, fix, modernize and maintain your product</h1>
       <div className="services-grid">
         {services.map(service => (
           <section key={service.question} className="service">

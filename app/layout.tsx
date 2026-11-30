@@ -4,10 +4,10 @@ import TopNav from "./TopNav";
 
 const SITE_URL = "https://jacobhomanics.com";
 // Keep under 60 characters. Used for the title tag and the Open Graph and Twitter titles.
-const TITLE = "Software Engineer | Build, Fix, Scale & Maintain Your App";
+const TITLE = "Independent Software Consultant | Austin, TX";
 // Keep under 160 characters. Used for the meta description and the Open Graph and Twitter descriptions.
 const DESCRIPTION =
-  "Software engineer consultant who builds MVPs, makes vibe coded apps production ready, modernizes legacy software, and maintains products.";
+  "Independent software consultant and freelance web and app developer in Austin, TX. I build MVPs, fix vibe coded apps, and modernize and maintain software.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     siteName: "Jacob Homanics",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, software engineer consultant" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -29,13 +29,14 @@ export const metadata: Metadata = {
   },
 };
 
-// Structured data so search engines can associate the logo with the site.
+// Structured data describing Jacob as an individual (not a company), so search and AI engines
+// can match the site to the person and his role.
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": "Person",
   name: "Jacob Homanics",
+  jobTitle: "Independent Software Consultant",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og-image.png`,
   description: DESCRIPTION,
   address: { "@type": "PostalAddress", addressLocality: "Austin", addressRegion: "TX", addressCountry: "US" },

@@ -1,6 +1,6 @@
 # Jacob Homanics
 
-> Software engineer consultant for businesses, based in Austin, TX. Works hybrid and remote. Builds MVPs, turns vibe-coded projects into real products, modernizes legacy products, and manages and maintains existing products.
+> Independent software consultant and freelance web and app developer, based in Austin, TX. Open to freelance, contract and consulting work. Works hybrid and remote. Builds MVPs, turns vibe-coded projects into real products, modernizes legacy products, and manages and maintains existing products.
 
 ## What I can help with
 
@@ -11,7 +11,7 @@ I help businesses build, fix, modernize and maintain their software.
 - Modernize legacy software.
 - Maintain products.
 
-I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products. They ship fast and are secure and scalable, built with modern frameworks and AI tools.
+I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products. They ship fast and are secure and scalable, built with modern frameworks and AI tools.
 
 ## Can you fix a vibe coded app?
 

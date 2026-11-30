@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
   // Keep under 160 characters.
   description:
-    "Contact Jacob Homanics, a software engineer consultant in Austin, TX. Send a message by email or phone, or reach out on LinkedIn, X, Telegram or text.",
+    "Contact Jacob Homanics, an independent software consultant in Austin, TX. Send a message by email or phone, or reach out on LinkedIn, X, Telegram or text.",
 };
 
 export default function Contact() {
   return (
     <main id="main" className="contact">
-      <h1 className="contact-title">Contact Jacob Homanics, software engineer consultant in Austin, TX</h1>
+      <h1 className="contact-title">Contact Jacob Homanics, independent software consultant in Austin, TX</h1>
       <div className="contact-form">
         <ContactForm />
       </div>

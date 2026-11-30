@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   // The title tag is inherited from the root layout, so every page shares it.
   // Keep under 160 characters.
   description:
-    "Answers to common questions about hiring a software engineer consultant in Austin, TX to build an MVP, modernize legacy products, or maintain existing ones.",
+    "Answers to common questions about hiring an independent software consultant in Austin to build an MVP, modernize legacy products, or maintain existing ones.",
 };
 
 type Tool = { name: string; icon: keyof typeof brandIcons; before?: string };
@@ -26,7 +26,7 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
       "Fix and make vibe coded apps production ready.",
       "Modernize legacy software.",
       "Maintain products.",
-      "I build websites, mobile apps, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
+      "I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
       "They ship fast and are secure and scalable, built with modern frameworks and AI tools.",
     ],
   },
@@ -156,7 +156,7 @@ export default function FAQ() {
     <main id="main" style={{ maxWidth: 680, margin: "0 auto", padding: "32px 16px" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }} />
       <h1 style={{ margin: "0 0 24px", fontSize: 28, lineHeight: 1.2 }}>
-        Frequently asked questions about working with a software engineer consultant
+        Frequently asked questions about working with an independent software consultant
       </h1>
       {faqs.map(item => (
         <section key={item.question} style={{ marginBottom: 20 }}>
