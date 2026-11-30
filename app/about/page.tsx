@@ -97,6 +97,9 @@ export default function About() {
           ) : null}
         </section>
       ))}
+      <p>
+        Looking to hire Jacob? See <Link href="/services">his services</Link> or read <Link href="/faq">the FAQ</Link>.
+      </p>
       <div>
         <Link href="/contact" className="button">
           Let&apos;s talk

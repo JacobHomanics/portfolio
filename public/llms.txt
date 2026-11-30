@@ -28,10 +28,10 @@ Open to hourly rates, task-based pricing, project-based pricing, and monthly ret
 ## Technologies
 
 - AI tools: Claude, ChatGPT, Grok, Gemini
-- Languages: TypeScript, JavaScript, Node, C#, Solidity
-- Frameworks: React, React Native, Vite, Next.js, Expo
-- Backend and databases: Convex, Supabase, Prisma, MongoDB, PostgreSQL
-- Hosting: Vercel, Cloudflare
+- Front end: React, React Native, Expo, Vite
+- Back end: Node.js, Convex, Supabase, Prisma, PostgreSQL
+- Web3 and games: Solidity, Unity, C#
+- Hosting: Vercel, Cloudflare, Google Cloud
 
 ## Pages
 

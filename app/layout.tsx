@@ -37,11 +37,25 @@ const structuredData = {
   name: "Jacob Homanics",
   jobTitle: "Independent Software Consultant",
   knowsAbout: ["Custom software", "Website development", "Website redesign", "Web app development"],
+  // Keep these names in sync with the services on app/services/page.tsx.
+  makesOffer: [
+    "Website and web app development",
+    "Website and vibe coded app fixes",
+    "Website redesign and software modernization",
+    "Product maintenance",
+  ].map(name => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, url: `${SITE_URL}/services` } })),
+  email: "homanicsjake@gmail.com",
+  telephone: "+17245180234",
   url: SITE_URL,
   image: `${SITE_URL}/og-image.png`,
   description: DESCRIPTION,
   address: { "@type": "PostalAddress", addressLocality: "Austin", addressRegion: "TX", addressCountry: "US" },
-  sameAs: ["https://www.linkedin.com/in/jacobhomanics", "https://x.com/jacobhomanics", "https://t.me/jacobhomanics"],
+  sameAs: [
+    "https://www.linkedin.com/in/jacobhomanics",
+    "https://x.com/jacobhomanics",
+    "https://t.me/jacobhomanics",
+    "https://github.com/JacobHomanics",
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

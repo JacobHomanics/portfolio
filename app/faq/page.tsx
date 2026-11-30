@@ -1,16 +1,29 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import BrandIcon from "../BrandIcon";
 import type { brandIcons } from "../brand-icons";
 
+// Keep the title under 60 characters and the description under 160.
+const TITLE = "Custom Software & Website Development FAQ | Austin";
+const DESCRIPTION =
+  "Answers to common questions about hiring an independent software consultant in Austin for custom software, website development, redesigns and fixes.";
+
 export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/faq" },
-  // The title tag is inherited from the root layout, so every page shares it.
-  // Keep under 160 characters.
-  description:
-    "Answers to common questions about hiring an independent software consultant in Austin for custom software, website development, redesigns and fixes.",
+  openGraph: {
+    type: "website",
+    siteName: "Jacob Homanics",
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
+  },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
 };
 
-type Tool = { name: string; icon: keyof typeof brandIcons; before?: string };
+// icon is optional: tools without a brand mark in brand-icons.ts are written as text only.
+type Tool = { name: string; icon?: keyof typeof brandIcons; before?: string };
 type Line = { label?: string; prefix?: string; tools: Tool[]; and?: boolean };
 
 // 4 to 6 FAQs. Each question is an h2 phrased the way a client would ask it, with the answer
@@ -69,14 +82,23 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
   },
   {
     question: "What frameworks are you most familiar with?",
+    // Tool lists match the About page, which is the source of truth.
     lines: [
       {
+        label: "Front end",
         tools: [
           { name: "React", icon: "react" },
           { name: "React Native", icon: "react" },
-          { name: "Vite", icon: "vite" },
-          { name: "Next.js", icon: "nextjs" },
           { name: "Expo", icon: "expo" },
+          { name: "Vite", icon: "vite" },
+        ],
+      },
+      {
+        label: "Web3 and games",
+        tools: [
+          { name: "Solidity", icon: "solidity" },
+          { name: "Unity" },
+          { name: "C#", icon: "csharp" },
         ],
       },
     ],
@@ -86,12 +108,12 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
     // One idea per line.
     lines: [
       {
-        label: "Backend and databases",
+        label: "Back end",
         tools: [
+          { name: "Node.js", icon: "node" },
           { name: "Convex", icon: "convex" },
           { name: "Supabase", icon: "supabase" },
           { name: "Prisma", icon: "prisma" },
-          { name: "MongoDB", icon: "mongodb" },
           { name: "PostgreSQL", icon: "postgresql" },
         ],
       },
@@ -100,6 +122,7 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
         tools: [
           { name: "Vercel", icon: "vercel" },
           { name: "Cloudflare", icon: "cloudflare" },
+          { name: "Google Cloud" },
         ],
       },
     ],
@@ -141,7 +164,7 @@ function ToolLine({ line }: { line: Line }) {
           {tool.before ?? (i === 0 ? "" : ", ")}
           {line.and && i === last ? "and " : null}
           <span className="tool">
-            <BrandIcon name={tool.icon} />
+            {tool.icon ? <BrandIcon name={tool.icon} /> : null}
             {tool.name}
           </span>
         </span>
@@ -172,6 +195,17 @@ export default function FAQ() {
           ))}
         </section>
       ))}
+      <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 20, marginTop: 8 }}>
+        <Link href="/contact" className="button">
+          Let&apos;s talk
+        </Link>
+        <Link href="/services" style={{ fontWeight: 600 }}>
+          See services
+        </Link>
+        <Link href="/about" style={{ fontWeight: 600 }}>
+          About Jacob
+        </Link>
+      </div>
     </main>
   );
 }

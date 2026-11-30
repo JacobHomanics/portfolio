@@ -49,6 +49,9 @@ export default function Home() {
           <span style={{ display: "block" }}>
             They ship fast and are secure and scalable, built with modern frameworks and AI tools.
           </span>
+          <span style={{ display: "block" }}>
+            See <Link href="/services">all my services</Link>.
+          </span>
         </p>
       </div>
       <script

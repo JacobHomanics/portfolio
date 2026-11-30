@@ -3,11 +3,23 @@ import ContactForm from "./ContactForm";
 import { ContactIcon } from "./icons";
 import { contactLinks } from "./links";
 
+// Keep the title under 60 characters and the description under 160.
+const TITLE = "Hire an Independent Software Consultant | Contact Jacob";
+const DESCRIPTION =
+  "Contact Jacob Homanics, an independent software consultant in Austin, TX. Send a message by email or phone, or reach out on LinkedIn, X, Telegram or text.";
+
 export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/contact" },
-  // Keep under 160 characters.
-  description:
-    "Contact Jacob Homanics, an independent software consultant in Austin, TX. Send a message by email or phone, or reach out on LinkedIn, X, Telegram or text.",
+  openGraph: {
+    type: "website",
+    siteName: "Jacob Homanics",
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
+  },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
 };
 
 export default function Contact() {
