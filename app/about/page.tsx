@@ -60,8 +60,9 @@ const sections: { question: string; lines?: string[]; bullets?: string[] }[] = [
   {
     question: "What tools does Jacob use?",
     lines: [
-      "React, React Native, Expo and Vite on the front end.",
-      "Node.js, Convex, Supabase, Prisma and PostgreSQL on the back end.",
+      "TypeScript and JavaScript as languages.",
+      "React, React Native, Next.js, Expo and Vite on the front end.",
+      "Node.js, Convex, Supabase, Prisma, MongoDB and PostgreSQL on the back end.",
       "Solidity, Unity and C# for Web3 and games.",
       "Vercel, Cloudflare and Google Cloud for hosting.",
     ],

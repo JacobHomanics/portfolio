@@ -85,10 +85,18 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
     // Tool lists match the About page, which is the source of truth.
     lines: [
       {
+        label: "Languages",
+        tools: [
+          { name: "TypeScript", icon: "typescript" },
+          { name: "JavaScript", icon: "javascript" },
+        ],
+      },
+      {
         label: "Front end",
         tools: [
           { name: "React", icon: "react" },
           { name: "React Native", icon: "react" },
+          { name: "Next.js", icon: "nextjs" },
           { name: "Expo", icon: "expo" },
           { name: "Vite", icon: "vite" },
         ],
@@ -114,6 +122,7 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
           { name: "Convex", icon: "convex" },
           { name: "Supabase", icon: "supabase" },
           { name: "Prisma", icon: "prisma" },
+          { name: "MongoDB", icon: "mongodb" },
           { name: "PostgreSQL", icon: "postgresql" },
         ],
       },
