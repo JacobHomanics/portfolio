@@ -1,21 +1,21 @@
 # Jacob Homanics
 
-> Independent software consultant and freelance web and app developer, based in Austin, TX. Open to freelance, contract and consulting work. Works hybrid and remote. Builds MVPs, turns vibe-coded projects into real products, modernizes legacy products, and manages and maintains existing products.
+> Independent software consultant and freelance web and app developer, based in Austin, TX. Open to freelance, contract and consulting work. Works hybrid and remote. Offers custom software, website development, website redesign and web app development. Builds websites, web apps and MVPs, fixes websites and vibe-coded projects, modernizes legacy products, and manages and maintains existing products.
 
 ## What I can help with
 
-I help businesses build, fix, modernize and maintain their software.
+I help businesses build, fix, redesign and maintain custom software, websites and web apps.
 
-- Build MVPs.
-- Fix and make vibe coded apps production ready.
-- Modernize legacy software.
+- Build websites, web apps and MVPs.
+- Fix websites and make vibe coded apps production ready.
+- Redesign websites and modernize legacy software.
 - Maintain products.
 
 I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products. They ship fast and are secure and scalable, built with modern frameworks and AI tools.
 
-## Can you fix a vibe coded app?
+## Can you fix my website or vibe coded app?
 
-Yes. I take a vibe coded app and make it secure, scalable and production ready.
+Yes. I fix websites and vibe coded apps and make them secure, scalable and production ready.
 
 I start by reviewing the code, security and hosting.
 
@@ -36,7 +36,7 @@ Open to hourly rates, task-based pricing, project-based pricing, and monthly ret
 ## Pages
 
 - [Home](https://jacobhomanics.com): who I am, what I do, and featured projects
-- [Services](https://jacobhomanics.com/services): building MVPs, making vibe coded apps production ready, modernizing legacy software, and maintaining products
+- [Services](https://jacobhomanics.com/services): custom software, website development, web app development, website redesign, fixing websites and vibe coded apps, and maintaining products
 - [About](https://jacobhomanics.com/about): who Jacob is, his experience, projects, tools and where he is based
 - [FAQ](https://jacobhomanics.com/faq): common questions about working with me
 - [Contact](https://jacobhomanics.com/contact): send a message by email or phone

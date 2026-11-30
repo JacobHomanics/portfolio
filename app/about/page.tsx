@@ -4,7 +4,7 @@ import Link from "next/link";
 // Keep the title under 60 characters and the description under 160.
 const TITLE = "Jacob Homanics | Independent Software Consultant | Austin";
 const DESCRIPTION =
-  "Jacob Homanics is an independent software consultant in Austin who takes web, mobile, game and Web3 products from prototype to launch for startups and teams.";
+  "Jacob Homanics is an independent software consultant in Austin who builds custom software, taking web, mobile, game and Web3 products from prototype to launch.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -37,8 +37,8 @@ export default function Home() {
         </div>
       </div>
       <h1 style={{ margin: 0, fontSize: 24, lineHeight: 1.25, maxWidth: 720 }}>
-        Independent Software Consultant to Build MVPs, Fix and Make Vibe Coded Apps Production Ready, Modernize Legacy
-        Software, and Maintain Products
+        Independent Software Consultant for Custom Software, Website Development, Web App Development and Website
+        Fixes
       </h1>
       <div className="home-intro">
         <h2 className="home-question">What do you build?</h2>

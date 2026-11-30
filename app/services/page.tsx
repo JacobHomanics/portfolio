@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 // Keep the title under 60 characters and the description under 160.
-const TITLE = "Freelance Software Services | Build, Fix, Modernize";
+const TITLE = "Custom Software & Website Development Services";
 const DESCRIPTION =
-  "Independent software consultant: I build MVPs, make vibe coded apps production ready, modernize legacy software, and maintain products.";
+  "Independent software consultant for custom software, website development, web app development and website redesign. I also fix websites and vibe coded apps.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,24 +24,24 @@ export const metadata: Metadata = {
 // with the direct answer, one idea per line. Only facts already on the site are used.
 const services = [
   {
-    question: "Can you build my MVP?",
+    question: "Can you build my website or web app?",
     lines: [
-      "Yes. I build MVPs for businesses.",
+      "Yes. I build custom websites, web apps and MVPs for businesses.",
       "I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
       "They ship fast and are secure and scalable, built with modern frameworks and AI tools.",
     ],
   },
   {
-    question: "Can you fix my vibe coded app?",
+    question: "Can you fix my website or vibe coded app?",
     lines: [
-      "Yes. I take a vibe coded app and make it secure, scalable and production ready.",
+      "Yes. I fix websites and vibe coded apps and make them secure, scalable and production ready.",
       "I start by reviewing the code, security and hosting.",
       "Then I fix bugs, clean up the structure and set it up to handle real users.",
     ],
   },
   {
-    question: "Can you modernize my legacy software?",
-    lines: ["Yes. I modernize legacy software."],
+    question: "Can you redesign my website or modernize my software?",
+    lines: ["Yes. I redesign websites and modernize legacy software."],
   },
   {
     question: "Can you maintain my product?",
@@ -52,7 +52,7 @@ const services = [
 export default function Services() {
   return (
     <main id="main" className="services">
-      <h1 className="services-title">Freelance software services to build, fix, modernize and maintain your product</h1>
+      <h1 className="services-title">Custom software, website development and web app development services</h1>
       <div className="services-grid">
         {services.map(service => (
           <section key={service.question} className="service">

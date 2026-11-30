@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   // The title tag is inherited from the root layout, so every page shares it.
   // Keep under 160 characters.
   description:
-    "Answers to common questions about hiring an independent software consultant in Austin to build an MVP, modernize legacy products, or maintain existing ones.",
+    "Answers to common questions about hiring an independent software consultant in Austin for custom software, website development, redesigns and fixes.",
 };
 
 type Tool = { name: string; icon: keyof typeof brandIcons; before?: string };
@@ -19,12 +19,12 @@ type Line = { label?: string; prefix?: string; tools: Tool[]; and?: boolean };
 const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[] }[] = [
   {
     question: "What can you help me with?",
-    answer: "I help businesses build, fix, modernize and maintain their software.",
+    answer: "I help businesses build, fix, redesign and maintain custom software, websites and web apps.",
     // One line per service, then what I build and how.
     plain: [
-      "Build MVPs.",
-      "Fix and make vibe coded apps production ready.",
-      "Modernize legacy software.",
+      "Build websites, web apps and MVPs.",
+      "Fix websites and make vibe coded apps production ready.",
+      "Redesign websites and modernize legacy software.",
       "Maintain products.",
       "I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products.",
       "They ship fast and are secure and scalable, built with modern frameworks and AI tools.",
@@ -60,8 +60,8 @@ const faqs: { question: string; answer?: string; plain?: string[]; lines?: Line[
     ],
   },
   {
-    question: "Can you fix a vibe coded app?",
-    answer: "Yes. I take a vibe coded app and make it secure, scalable and production ready.",
+    question: "Can you fix my website or vibe coded app?",
+    answer: "Yes. I fix websites and vibe coded apps and make them secure, scalable and production ready.",
     plain: [
       "I start by reviewing the code, security and hosting.",
       "Then I fix bugs, clean up the structure and set it up to handle real users.",
