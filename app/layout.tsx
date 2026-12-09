@@ -31,32 +31,63 @@ export const metadata: Metadata = {
   },
 };
 
-// Structured data describing Jacob as an individual (not a company), so search and AI engines
-// can match the site to the person and his role.
+// Structured data describing Jacob as an individual, plus his solo consulting practice as a
+// ProfessionalService that he founded and runs. Both share one @id graph so search and AI engines
+// treat them as the same person and business, not a separate company.
+const PERSON_ID = `${SITE_URL}/#person`;
+const BUSINESS_ID = `${SITE_URL}/#business`;
+const ADDRESS = { "@type": "PostalAddress", addressLocality: "Austin", addressRegion: "TX", addressCountry: "US" };
+const KNOWS_ABOUT = ["Custom software", "Website development", "Website redesign", "Web app development"];
+// Keep these names in sync with the services on app/services/page.tsx.
+const OFFERS = [
+  "Website and web app development",
+  "Website and vibe coded app fixes",
+  "Website redesign and software modernization",
+  "Product maintenance",
+].map(name => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, url: `${SITE_URL}/services` } }));
+const SAME_AS = [
+  "https://www.linkedin.com/in/jacobhomanics",
+  "https://x.com/jacobhomanics",
+  "https://t.me/jacobhomanics",
+  "https://github.com/JacobHomanics",
+];
+
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Jacob Homanics",
-  jobTitle: "Independent Software Consultant",
-  knowsAbout: ["Custom software", "Website development", "Website redesign", "Web app development"],
-  // Keep these names in sync with the services on app/services/page.tsx.
-  makesOffer: [
-    "Website and web app development",
-    "Website and vibe coded app fixes",
-    "Website redesign and software modernization",
-    "Product maintenance",
-  ].map(name => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, url: `${SITE_URL}/services` } })),
-  email: "homanicsjake@gmail.com",
-  telephone: "+17245180234",
-  url: SITE_URL,
-  image: `${SITE_URL}/og-image.png`,
-  description: DESCRIPTION,
-  address: { "@type": "PostalAddress", addressLocality: "Austin", addressRegion: "TX", addressCountry: "US" },
-  sameAs: [
-    "https://www.linkedin.com/in/jacobhomanics",
-    "https://x.com/jacobhomanics",
-    "https://t.me/jacobhomanics",
-    "https://github.com/JacobHomanics",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": PERSON_ID,
+      name: "Jacob Homanics",
+      jobTitle: "Independent Software Consultant",
+      knowsAbout: KNOWS_ABOUT,
+      makesOffer: OFFERS,
+      worksFor: { "@id": BUSINESS_ID },
+      email: "homanicsjake@gmail.com",
+      telephone: "+17245180234",
+      url: SITE_URL,
+      image: `${SITE_URL}/og-image.png`,
+      description: DESCRIPTION,
+      address: ADDRESS,
+      sameAs: SAME_AS,
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": BUSINESS_ID,
+      name: "Jacob Homanics",
+      description:
+        "Independent software consulting practice run by Jacob Homanics: custom software, website development, website redesign, web app development, website fixes, backends and databases.",
+      founder: { "@id": PERSON_ID },
+      employee: { "@id": PERSON_ID },
+      url: SITE_URL,
+      image: `${SITE_URL}/og-image.png`,
+      email: "homanicsjake@gmail.com",
+      telephone: "+17245180234",
+      address: ADDRESS,
+      areaServed: { "@type": "City", name: "Austin, TX" },
+      knowsAbout: [...KNOWS_ABOUT, "Backends and databases"],
+      makesOffer: OFFERS,
+    },
   ],
 };
 

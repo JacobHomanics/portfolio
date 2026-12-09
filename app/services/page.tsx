@@ -60,7 +60,7 @@ const serviceStructuredData = services.map(service => ({
   name: service.name,
   description: service.lines.join(" "),
   url: "https://jacobhomanics.com/services",
-  provider: { "@type": "Person", name: "Jacob Homanics", url: "https://jacobhomanics.com" },
+  provider: { "@type": "Person", "@id": "https://jacobhomanics.com/#person", name: "Jacob Homanics", url: "https://jacobhomanics.com" },
 }));
 
 export default function Services() {
