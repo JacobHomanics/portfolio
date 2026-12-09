@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     siteName: "Jacob Homanics",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
+    images: [{ url: "/og-image.png?v=2", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
   },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png?v=2"] },
 };
 
 // icon is optional: tools without a brand mark in brand-icons.ts are written as text only.

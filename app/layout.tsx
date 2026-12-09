@@ -21,13 +21,13 @@ export const metadata: Metadata = {
     siteName: "Jacob Homanics",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
+    images: [{ url: "/og-image.png?v=2", width: 1200, height: 630, alt: "Jacob Homanics, independent software consultant" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.png"],
+    images: ["/og-image.png?v=2"],
   },
 };
 
@@ -66,7 +66,7 @@ const structuredData = {
       email: "homanicsjake@gmail.com",
       telephone: "+17245180234",
       url: SITE_URL,
-      image: `${SITE_URL}/og-image.png`,
+      image: `${SITE_URL}/og-image.png?v=2`,
       description: DESCRIPTION,
       address: ADDRESS,
       sameAs: SAME_AS,
@@ -80,7 +80,7 @@ const structuredData = {
       founder: { "@id": PERSON_ID },
       employee: { "@id": PERSON_ID },
       url: SITE_URL,
-      image: `${SITE_URL}/og-image.png`,
+      image: `${SITE_URL}/og-image.png?v=2`,
       email: "homanicsjake@gmail.com",
       telephone: "+17245180234",
       address: ADDRESS,
