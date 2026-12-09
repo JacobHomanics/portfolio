@@ -8,8 +8,8 @@ import image5 from "../assets/images/projects/pizza-people.webp";
 import image6 from "../assets/images/projects/carstarz.png";
 import image7 from "../assets/images/projects/independent-games.png";
 
-export const projects: { name: string; description: string; url: string; image: StaticImageData }[] = [
-  { name: "Bill Murray 1000", description: "I launched blockchain-powered applications and digital experiences for Bill Murray 1000, engineering and deploying its Ethereum smart contracts. The launch attracted 500+ unique users and generated $240K+ in revenue.", url: "https://opensea.io/collection/billmurray1000", image: image0 },
+export const projects: { name: string; description: string; url?: string; image: StaticImageData }[] = [
+  { name: "Bill Murray 1000", description: "I launched the applications and digital experiences for Bill Murray 1000. The launch attracted 500+ unique users and generated $240K+ in revenue.", image: image0 },
   { name: "Reputation & Roles Starter Kit", description: "Secured a $60K grant to develop the Reputation & Roles Starter Kit, an open-source framework for tracking and rewarding trust between individuals and organizations.", url: "https://github.com/ATXDAO/rep-and-roles-starter-kit", image: image1 },
   { name: "Brandgage", description: "At Brandgage, I developed interactive applications, video games, and immersive VR/AR experiences showcased at multiple pharmaceutical conferences, combining real-time 3D, game development, and interactive storytelling.", url: "https://www.brandgage.com", image: image2 },
   { name: "Disgo", description: "Disgo is a social discovery platform, and Bartynder is a B2B2C platform for hospitality businesses. I led engineering for both, shipping two cross-platform apps that serve 800+ users, working with 5 design partners, and onboarding 10+ venues.", url: "https://app.disgoapp.io", image: image3 },

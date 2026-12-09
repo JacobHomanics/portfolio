@@ -3,7 +3,8 @@
 // Ported from the ProjectCarousel on the previous site's newer pages: shows one project at a time
 // and cross-fades to the next on a timer, looping forever. It holds while the pointer is over it
 // or a finger is on it, or keyboard focus is inside it, and it has a pause button (WCAG 2.2.2).
-// With reduced motion on, it doesn't change on its own and shows arrows.
+// Previous and next arrows sit on the image, and the left and right arrow keys work while focus is
+// inside it. With reduced motion on, it doesn't change on its own.
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -47,6 +48,7 @@ export default function ProjectShowcase() {
   const [focused, setFocused] = useState(false);
   const [userPaused, setUserPaused] = useState(false);
   const [reduceMotion, setReduceMotion] = useState(false);
+  const [announce, setAnnounce] = useState(false);
   const touchTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const slideWidth = Math.min(MAX_SLIDE_WIDTH, Math.max(containerWidth - 48, 240));
@@ -70,6 +72,10 @@ export default function ProjectShowcase() {
   }, []);
 
   const showProject = useCallback((next: number) => setIndex(next), []);
+  const step = (by: number) => {
+    setAnnounce(true);
+    showProject((index + by + count) % count);
+  };
 
   useEffect(() => {
     if (reduceMotion || paused || containerWidth === 0) return;
@@ -93,17 +99,10 @@ export default function ProjectShowcase() {
     touchTimer.current = setTimeout(() => setTouching(false), RESUME_AFTER_TOUCH_MS);
   };
 
-  const arrow = {
-    width: 36,
-    height: 36,
-    borderRadius: 999,
-    border: 0,
-    padding: 0,
-    cursor: "pointer",
-    fontSize: 20,
-    color: colors.heading,
-    background: colors.surfaceMuted,
-  } as const;
+  const compact = containerWidth < 500;
+  const imageHeight = `min(${Math.round(slideWidth / (compact ? 2.2 : 16 / 9))}px, ${compact ? 13 : 24}dvh)`;
+  // On a short phone image the arrows sit at its bottom corners, clear of the pause button.
+  const arrowTop = compact ? `calc(${imageHeight} - 44px)` : `calc(${imageHeight} / 2 - 18px)`;
 
   return (
     <section
@@ -118,6 +117,11 @@ export default function ProjectShowcase() {
       onTouchStart={onTouchStart}
       onTouchEnd={onTouchEnd}
       onTouchCancel={onTouchEnd}
+      onKeyDown={e => {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        e.preventDefault();
+        step(e.key === "ArrowLeft" ? -1 : 1);
+      }}
       style={{ width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: containerWidth === 0 ? 0 : 1 }}
     >
       {/* All cards share one grid cell, so the frame is as tall as the longest description and
@@ -137,12 +141,11 @@ export default function ProjectShowcase() {
               transition: reduceMotion ? "none" : `opacity ${FADE_MS}ms ease`,
             }}
           >
+            {/* A project with no url shows as a plain card, not a link. */}
             <a
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={p.name}
-              tabIndex={i === index ? 0 : -1}
+              {...(p.url
+                ? { href: p.url, target: "_blank", rel: "noopener noreferrer", "aria-label": p.name, tabIndex: i === index ? 0 : -1 }
+                : {})}
               style={{
                 display: "flex",
                 flexDirection: "column",
@@ -155,7 +158,7 @@ export default function ProjectShowcase() {
                 boxSizing: "border-box",
               }}
             >
-              <div style={{ position: "relative", width: "100%", height: `min(${Math.round(slideWidth / (containerWidth < 500 ? 2.2 : 16 / 9))}px, ${containerWidth < 500 ? 13 : 24}dvh)`, background: colors.surfaceMuted }}>
+              <div style={{ position: "relative", width: "100%", height: imageHeight, background: colors.surfaceMuted }}>
                 <Image
                   src={p.image}
                   alt={p.name}
@@ -179,6 +182,28 @@ export default function ProjectShowcase() {
             </a>
           </div>
         ))}
+        <button
+          type="button"
+          aria-label="Previous project"
+          className="carousel-arrow carousel-arrow-prev"
+          style={{ top: arrowTop }}
+          onClick={() => step(-1)}
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          aria-label="Next project"
+          className="carousel-arrow carousel-arrow-next"
+          style={{ top: arrowTop }}
+          onClick={() => step(1)}
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
         {!reduceMotion && (
           <button
             type="button"
@@ -200,19 +225,9 @@ export default function ProjectShowcase() {
         )}
       </div>
 
-      {reduceMotion && (
-        <div style={{ marginTop: 20, display: "flex", alignItems: "center", justifyContent: "center", gap: 16 }}>
-          <button type="button" aria-label="Previous project" onClick={() => showProject((index - 1 + count) % count)} style={arrow}>
-            ‹
-          </button>
-          <span style={{ fontSize: 14, fontWeight: 600, color: colors.textMuted }}>
-            {index + 1} / {count}
-          </span>
-          <button type="button" aria-label="Next project" onClick={() => showProject((index + 1) % count)} style={arrow}>
-            ›
-          </button>
-        </div>
-      )}
+      <p aria-live="polite" className="sr-only">
+        {announce ? `Project ${index + 1} of ${count}: ${projects[index].name}` : ""}
+      </p>
     </section>
   );
 }

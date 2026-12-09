@@ -44,10 +44,13 @@ export default function Home() {
         <h2 className="home-question">What do you build?</h2>
         <p className="home-lines" style={{ margin: 0, fontSize: 16, fontWeight: 700, maxWidth: 560 }}>
           <span style={{ display: "block" }}>
-            I build websites, mobile apps, backends, databases, video games, VR/AR apps, tooling, smart contracts and blockchain products.
+            I build websites, web and mobile apps, backends and databases, from prototype to launch.
           </span>
           <span style={{ display: "block" }}>
-            They ship fast and are secure and scalable, built with modern frameworks and AI tools.
+            I also redesign and fix existing websites, and build games, VR/AR and Web3 products.
+          </span>
+          <span style={{ display: "block" }}>
+            My products have generated $240K+ in revenue.
           </span>
           <span style={{ display: "block" }}>
             See <Link href="/services">all my services</Link>.

@@ -26,56 +26,46 @@ const sections: { question: string; lines?: string[]; bullets?: string[] }[] = [
   {
     question: "Who is Jacob Homanics?",
     lines: [
-      "Jacob Homanics is an independent software consultant and full stack engineer based in Austin, Texas.",
-      "He takes ideas from prototype to launch.",
-      "He has shipped web, mobile, game and Web3 products that generated $240K+ in revenue.",
+      "Jacob Homanics is an independent software consultant and freelance web and app developer in Austin, Texas.",
+      "He builds websites, web and mobile apps, backends and databases, from prototype to launch.",
+      "His web, mobile, game and Web3 products have generated $240K+ in revenue.",
+      "He is open to freelance, contract and consulting work.",
     ],
   },
   {
     question: "How much experience does Jacob have?",
     lines: ["Jacob has 9+ years of software experience, starting in 2017."],
     bullets: [
-      "2017 to 2019: Unity developer at Brandgage, building games, VR/AR experiences and Electron apps for pharmaceutical conferences.",
+      "2017 to 2019: Unity developer at Brandgage, building games, VR/AR and Electron apps.",
       "2019 to 2022: independent developer, shipping 3 mobile games, web RPGs and 5 Unity Asset Store tools.",
-      "2022 to now: product engineering for Project Venkman, ATX DAO, Bigshot Toyworks, Agora, CarStarz and Disgo.",
-    ],
-  },
-  {
-    question: "Who does Jacob work with?",
-    lines: [
-      "Jacob works with founders, startups and small teams that need more than someone who writes code.",
-      "He has spent much of his career taking products from concept to launch in small, fast-moving teams.",
+      "2022 to now: product engineer for Project Venkman, ATX DAO, Bigshot Toyworks, Agora, CarStarz and Disgo.",
     ],
   },
   {
     question: "What has Jacob built?",
     bullets: [
-      "Disgo: maintained apps serving 800+ users and 5 design partners, and worked with the founder to build and pivot the product.",
-      "Project Venkman: launched the Bill Murray 1000, which reached 500+ users and $240K+ in revenue, and helped rescue a critical launch.",
-      "Bigshot Toyworks: launched products that generated $60K+ in revenue and were promoted in the Coinbase Wallet app.",
-      "Agora: built the submission page for OP Atlas, which rewarded 250+ open source developers.",
+      "Disgo: maintained apps for 800+ users and 5 design partners, and helped the founder pivot the product.",
+      "Project Venkman: launched the Bill Murray 1000, which reached 500+ users and $240K+ in revenue.",
+      "Bigshot Toyworks: launched products that earned $60K+ and were promoted in the Coinbase Wallet app.",
+      "Agora: built the OP Atlas submission page, which rewarded 250+ open source developers.",
       "ATX DAO: led a $60K grant to build an open source framework that tracks and rewards trust.",
     ],
   },
   {
     question: "What tools does Jacob use?",
     lines: [
-      "TypeScript and JavaScript as languages.",
-      "React, React Native, Next.js, Expo and Vite on the front end.",
-      "Node.js, Convex, Supabase, Prisma, MongoDB and PostgreSQL on the back end.",
-      "Solidity, Unity and C# for Web3 and games.",
-      "Vercel, Cloudflare and Google Cloud for hosting.",
+      "Jacob builds in TypeScript and JavaScript.",
+      "Front end: React, React Native, Next.js, Expo and Vite.",
+      "Backends and databases: Node.js, Convex, Supabase, Prisma, MongoDB and PostgreSQL.",
+      "Web3 and games: Solidity, Unity and C#.",
+      "Hosting: Vercel, Cloudflare and Google Cloud.",
     ],
   },
   {
     question: "Has Jacob spoken at events?",
     lines: [
-      "Yes. Jacob gave a 14-minute talk with Filecoin at FIL Network Base Austin 23 on bringing decentralized technology into traditional video games.",
+      "Yes. Jacob spoke with Filecoin at FIL Network Base Austin 23 about bringing decentralized technology into video games.",
     ],
-  },
-  {
-    question: "Where is Jacob based?",
-    lines: ["Jacob is based in Austin, Texas, and is open to freelance, contract and consulting work."],
   },
 ];
 
